@@ -28,7 +28,7 @@ Scope: free-tier modules only, from vulnerability assessment through password at
 | 02     | File Transfers                 | Complete    |
 | 03     | Shells & Payloads              | Complete    |
 | 04     | Using the Metasploit Framework | Complete    |
-| 05     | Password Attacks               | In progress |
+| 05     | Password Attacks               | Complete    |
 
 ---
 
@@ -89,13 +89,13 @@ Exploit modules, payloads, sessions and jobs, and Meterpreter against Windows an
 ### Password Attacks
 [`05-password-attacks/`](05-password-attacks/)
 
-Cracking hashes, protected files and archives, attacking network services, and extracting credentials from Windows.
+Cracking hashes, protected files and archives, attacking network services, hunting credentials on Windows and Linux, and lateral movement through Active Directory.
 
-**Tools:** John the Ripper, Hashcat, bopscrk, Hydra, NetExec, Evil-WinRM, Impacket, pypykatz, Mimikatz
+**Tools:** John the Ripper, Hashcat, bopscrk, Hydra, NetExec, Evil-WinRM, Impacket, pypykatz, Mimikatz, Kerbrute, Rubeus, Certipy
 
-**Covers:** Hash cracking with John and Hashcat, custom wordlists and rules, protected files and archives (including BitLocker), attacks on WinRM, SSH, RDP, and SMB, default credentials, and the SAM, LSASS, and Credential Manager
+**Covers:** Hash cracking with John and Hashcat, custom wordlists and rules, protected files and archives (including BitLocker), attacks on WinRM, SSH, RDP, and SMB, default credentials, the SAM, LSASS, and Credential Manager, dumping NTDS.dit, credential hunting across Windows, Linux, network traffic, and shares, and lateral movement with pass-the-hash, pass-the-ticket, and pass-the-certificate
 
-**Status:** In progress, notes run through Windows Credential Manager
+**Status:** All 22 notes, through the skills assessment
 
 ---
 
